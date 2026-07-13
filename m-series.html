@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M Series | BMW - The Ultimate Driving Machine</title>
+    <meta name="description" content="Experience luxury, performance, and innovation with BMW. Explore the latest BMW models, book a test drive, and find your perfect BMW.">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="0.5"/>
+  <path d="M50 2 L50 50 L2 50 A48 48 0 0 1 50 2Z" fill="#0066B1"/>
+  <path d="M50 2 L50 50 L98 50 A48 48 0 0 0 50 2Z" fill="currentColor" opacity="0.1"/>
+  <path d="M50 98 L50 50 L2 50 A48 48 0 0 0 50 98Z" fill="currentColor" opacity="0.1"/>
+  <path d="M50 98 L50 50 L98 50 A48 48 0 0 1 50 98Z" fill="#0066B1"/>
+  <text x="50" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="currentColor">BMW</text>
+</svg>
+            <span class="brand-text">BMW</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                style="background: transparent; border: 1px solid var(--bmw-gray); padding: 8px 12px; border-radius: 5px;">
+            <i class="fas fa-bars" style="color: var(--bmw-white);"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link " href="index.html">Home</a>
+                        <a class="nav-link " href="series.html">Series</a>
+                        <a class="nav-link active" href="m-series.html">M Series</a>
+                        <a class="nav-link " href="electric.html">Electric</a>
+                        <a class="nav-link " href="suv.html">SUVs</a>
+                        <a class="nav-link " href="compare.html">Compare</a>
+                        <a class="nav-link " href="test-drive.html">Test Drive</a>
+                        <a class="nav-link " href="emi.html">EMI</a>
+                        <a class="nav-link " href="gallery.html">Gallery</a>
+                        <a class="nav-link " href="contact.html">Contact</a></li>
+                <li class="nav-item">
+                    <div class="search-container">
+                        <input type="text" class="search-input" id="search-input" placeholder="Search cars...">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <div class="wishlist-counter" onclick="goToCompare()" title="Compare Cars">
+                        <i class="fas fa-balance-scale"></i>
+                        <span class="wishlist-count" style="display: none;">0</span>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <button class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <section class="page-header">
+        <div class="page-header-content" data-aos="fade-up">
+            <h1 class="page-header-title">BMW <span>M Series</span></h1>
+            <p class="page-header-subtitle">Born on the Track. Built for the Road.</p>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: var(--bmw-black);">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">M Performance</span>
+                <h2 class="section-title">The <span>M Division</span></h2>
+                <p class="section-desc">Race-bred performance meets everyday usability. The M badge represents the pinnacle of BMW engineering.</p>
+            </div>
+
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="mseries">M Models</button>
+            </div>
+
+            <div class="row" id="car-grid" data-category="mseries"></div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: linear-gradient(180deg, var(--bmw-dark-gray), var(--bmw-black));">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 order-lg-2" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=700&h=500&fit=crop" alt="BMW M" style="border-radius: 16px; width: 100%; box-shadow: 0 20px 60px rgba(0,0,0,0.4);">
+                </div>
+                <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+                    <span class="section-label">M Heritage</span>
+                    <h2 class="section-title" style="text-align: left;">Engineered for <span>Performance</span></h2>
+                    <p style="color: var(--bmw-silver); line-height: 1.8; margin-bottom: 20px;">
+                        The BMW M GmbH was founded in 1972 with a clear mission: to create the ultimate driving machines. Every M vehicle is developed on the world's most demanding racetracks, including the Nürburgring Nordschleife, before it reaches the road.
+                    </p>
+                    <p style="color: var(--bmw-silver); line-height: 1.8; margin-bottom: 30px;">
+                        From the M2's pure driving dynamics to the XM's groundbreaking hybrid technology, the M lineup offers something for every performance enthusiast. Experience the thrill of M TwinPower Turbo engines, M xDrive all-wheel drive, and M Carbon Ceramic brakes.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <div class="text-center" style="padding: 15px 25px; background: var(--bmw-dark-gray); border-radius: 12px; border: 1px solid var(--bmw-gray);">
+                            <div style="font-size: 1.5rem; font-weight: 700; color: #e74c3c;">644</div>
+                            <div style="font-size: 0.8rem; color: var(--bmw-silver);">Max HP (XM)</div>
+                        </div>
+                        <div class="text-center" style="padding: 15px 25px; background: var(--bmw-dark-gray); border-radius: 12px; border: 1px solid var(--bmw-gray);">
+                            <div style="font-size: 1.5rem; font-weight: 700; color: #e74c3c;">3.0s</div>
+                            <div style="font-size: 0.8rem; color: var(--bmw-silver);">Fastest 0-100</div>
+                        </div>
+                        <div class="text-center" style="padding: 15px 25px; background: var(--bmw-dark-gray); border-radius: 12px; border: 1px solid var(--bmw-gray);">
+                            <div style="font-size: 1.5rem; font-weight: 700; color: #e74c3c;">305</div>
+                            <div style="font-size: 0.8rem; color: var(--bmw-silver);">Top Speed (km/h)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="footer-brand">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="0.5"/>
+  <path d="M50 2 L50 50 L2 50 A48 48 0 0 1 50 2Z" fill="#0066B1"/>
+  <path d="M50 2 L50 50 L98 50 A48 48 0 0 0 50 2Z" fill="currentColor" opacity="0.1"/>
+  <path d="M50 98 L50 50 L2 50 A48 48 0 0 0 50 98Z" fill="currentColor" opacity="0.1"/>
+  <path d="M50 98 L50 50 L98 50 A48 48 0 0 1 50 98Z" fill="#0066B1"/>
+  <text x="50" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="currentColor">BMW</text>
+</svg>
+                    <p>Sheer Driving Pleasure. Experience the ultimate in luxury, performance, and innovation with BMW. The Ultimate Driving Machine since 1916.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="series.html"><i class="fas fa-chevron-right"></i> BMW Series</a></li>
+                    <li><a href="m-series.html"><i class="fas fa-chevron-right"></i> M Series</a></li>
+                    <li><a href="electric.html"><i class="fas fa-chevron-right"></i> Electric</a></li>
+                    <li><a href="suv.html"><i class="fas fa-chevron-right"></i> SUVs</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="test-drive.html"><i class="fas fa-chevron-right"></i> Test Drive</a></li>
+                    <li><a href="emi.html"><i class="fas fa-chevron-right"></i> EMI Calculator</a></li>
+                    <li><a href="compare.html"><i class="fas fa-chevron-right"></i> Compare Cars</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <h4 class="footer-title">Contact Info</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> BMW India Pvt. Ltd., 2nd Floor, Tower C, Building No. 8, DLF Cyber City, Gurugram - 122002</li>
+                    <li><i class="fas fa-phone"></i> 1800-102-2269 (Toll Free)</li>
+                    <li><i class="fas fa-envelope"></i> info@bmw.in</li>
+                    <li><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BMW India. All rights reserved. | <a href="#" style="color: var(--bmw-blue);">Privacy Policy</a> | <a href="#" style="color: var(--bmw-blue);">Terms of Service</a></p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" title="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+    <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS Animation -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<!-- Main JS -->
+<script src="js/main.js"></script>
+<script>
+    // Initialize AOS
+    AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100
+    });
+</script>
+</body>
+</html>
